@@ -1,0 +1,20 @@
+[theme]
+base = "dark"
+primaryColor = "#41d6af"
+backgroundColor = "#071923"
+secondaryBackgroundColor = "#13313c"
+textColor = "#e7f4f0"
+font = "Segoe UI"
+headingFont = "Georgia"
+borderColor = "#2c555c"
+linkColor = "#79e7c5"
+baseRadius = "0.8rem"
+showWidgetBorder = true
+chartCategoricalColors = ["#41d6af", "#77bafa", "#dfbd77", "#b39af0", "#83c98f", "#ed9fa4"]
+
+[theme.sidebar]
+backgroundColor = "#0a222d"
+secondaryBackgroundColor = "#163540"
+textColor = "#e7f4f0"
+primaryColor = "#41d6af"
+borderColor = "#2c555c"
