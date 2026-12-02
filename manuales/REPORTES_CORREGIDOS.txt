@@ -1,0 +1,36 @@
+REPORTES CORREGIDOS — 01/12/2026
+
+1. Extrae toda la carpeta y ejecuta INICIAR.cmd.
+2. En Centro de reportes se abre Ejemplos guiados (DEMO).
+   La vista previa principal muestra tres fichas completas, ordenadas por código
+   y después por fecha de asignación. No hay que buscar ejemplos debajo de una
+   tabla vacía. Los datos ficticios no se guardan en tu base de datos.
+3. Selecciona uno de los diez reportes, numerados del 01 al 10.
+4. Lee la fuente, el resumen, las filas y Ejemplo explicado paso a paso.
+5. Pulsa Preparar PDF de ejemplo y después Descargar ejemplo DEMO PDF.
+   Al cambiar de reporte o fuente se oculta cualquier descarga anterior que no
+   corresponda a la selección. Las fechas de asignación sin dato van al final.
+6. Para trabajar con tus fichas elige Mis registros de Supabase.
+   Si no tienes registros se explica cómo comenzar y aparece Ver ejemplos completos.
+   El reporte real solo se habilita cuando la fuente contiene filas.
+7. Para presentar sin cuenta ejecuta EJEMPLOS.cmd y abre Centro de reportes.
+
+También hay diez PDF ya preparados en ejemplos_pdf, uno por reporte.
+Son ejemplos ficticios y conservan el mapeo académico de la actividad, cuyo
+título y módulo de origen no siempre coinciden temáticamente. Cada documento
+explica su fuente y alcance. No se han inventado cálculos ni certificaciones.
+En pantalla y PDF se muestra un listado de código, descripción, estado y fecha
+de asignación, con el resumen de fichas y sus vínculos.
+
+Validación de esta corrección:
+- 43 pruebas automatizadas aprobadas en 27.522 segundos.
+- Los diez reportes de ejemplo generan un PDF de una página y tres fichas.
+- Diez PDF renderizados y revisados; se verificó la tabla también en navegador.
+- Preparación del PDF desde la pantalla verificada en navegador.
+- Cambio de fuente/reporte sin mezclar descargas, errores reales recuperables,
+  orden de varias asignaciones y separación DEMO/Supabase comprobados.
+- Inicio y pantalla de reportes: estado ready en el API de pruebas de Streamlit.
+
+Las pruebas no modificaron Supabase ni enviaron credenciales.
+Se conserva la conexión y los veinte módulos MVC de la entrega anterior.
+La agenda real aún requiere SQL 03 si no has creado sus dos tablas.

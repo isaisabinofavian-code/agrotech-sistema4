@@ -1,0 +1,86 @@
+AGROTECH ESTUDIO — GUÍA ACTUAL · 01/12/2026
+
+INICIAR EN VISUAL STUDIO CODE
+1. Extrae todo el ZIP en una carpeta nueva.
+2. Abre AGROTECH.code-workspace en Visual Studio Code.
+3. Abre Terminal > Nueva terminal y ejecuta .\INICIAR.cmd
+   El iniciador prepara las dependencias si faltan. Necesitas Python 3.11 o
+   posterior; se recomienda 3.13. No ejecutes app.py como un archivo Python normal.
+4. Para mostrar ejemplos sin correo ni base de datos, ejecuta .\EJEMPLOS.cmd
+   Utiliza el puerto 8502 y abre demo.py. Cierra con Ctrl+C.
+5. Para ejecutar con F5, instala primero las dependencias con INSTALAR.cmd
+   y utiliza la configuración Streamlit incluida en .vscode.
+
+TU CONEXIÓN REAL
+La carpeta conserva tu proyecto yibtvutxagafjycrqizi.supabase.co.
+Los valores están en .streamlit/secrets.toml:
+SUPABASE_URL = URL base del proyecto, sin /rest/v1/
+SUPABASE_KEY = clave pública del proyecto
+En una base EXISTENTE compatible, ejecuta únicamente el archivo completo
+sql/03_agenda_y_escenarios.sql en Supabase > SQL Editor > New query > Run.
+Agrega agro_tareas y agro_escenarios sin borrar las tablas anteriores.
+No ejecutes de nuevo la instalación limpia sobre tus datos existentes.
+En una base NUEVA usa primero 01_instalacion_limpia.sql y después 03.
+Para otros esquemas antiguos, revisa 00_diagnostico.sql y 02_actualizacion_compatible.sql.
+La aplicación y la clave pública no ejecutan estas migraciones administrativas.
+
+CAMBIOS DE ESTA EDICIÓN
+Inicio: portadas fotográficas, fondo ambiental, tarjetas ilustradas, efectos de
+entrada y selección, actividad reciente, pasos de trabajo y panel DEMO opcional.
+Una cuenta sin registros mantiene sus totales reales en cero. Elige Ejemplos DEMO
+para ver indicadores, actividad y tres tareas ficticias sin escribir en Supabase.
+
+Módulos: se conservan los 20 modelos, vistas y controladores. Un Panorama sin
+fichas ofrece ejemplos identificados y un gráfico de práctica. Crea registros en
+Nuevo para que aparezcan tus datos propios. No se inventan datos reales.
+
+Reportes: abre ejemplos guiados completos por defecto. El selector permite
+cambiar a Mis registros de Supabase. Hay una única vista previa para la fuente
+seleccionada, con descripción, estados, resumen y ejemplo explicado paso a paso.
+Consulta REPORTES_CORREGIDOS.txt para los pasos actualizados.
+Preparar reporte real queda desactivado cuando no hay filas; puedes preparar un
+PDF de ejemplo identificado como DEMO. Se mantienen los diez reportes y el mapeo
+académico recibido. Un título no convierte ese listado en un cálculo agronómico.
+Lee COMO_LEER_LOS_REPORTES.txt para su alcance y las huellas de comprobación.
+
+Agenda: si falta su tabla, muestra una explicación y permite descargar SQL 03,
+reintentar o abrir una agenda DEMO con tareas de ejemplo. La práctica admite
+crear y cambiar tareas en memoria. No sustituye la agenda guardada en Supabase.
+
+Personalizar: cuatro pestañas para identidad, apariencia, movimiento e imágenes.
+Puedes elegir nombre, paleta/color, portada, tres tipografías, tamaño de letra,
+fondo Bosque/Océano/Medianoche, densidad, redondeado, sombras, 2 a 4 columnas,
+altura de fotos, animaciones, velocidad y efectos al pasar el cursor.
+Puedes subir portada y logotipo propios JPG/PNG de hasta 5 MB y 16 megapíxeles.
+Se validan y redimensionan antes de guardarse en tu carpeta privada de Storage.
+El perfil conserva su avatar. Revisa la vista previa y pulsa Guardar diseño.
+Las preferencias se conservan en los metadatos de tu cuenta de Supabase Auth;
+las imágenes usan agrotech-avatares. Restaurar diseño no borra fichas ni archivos.
+Las animaciones respetan la preferencia de movimiento reducido del dispositivo.
+
+Conexión y ayuda: diagnóstico de sesión, perfil, 64 tablas y carpeta de imágenes;
+soluciones por componente, ayuda buscable y descarga de diagnóstico sin claves
+ni datos privados. La prueba es de lectura: no certifica un guardado real.
+El manual PDF y Word de versiones anteriores sigue incluido. Esta guía actualiza
+sus instrucciones de interfaz; no todas sus capturas reflejan esta edición.
+
+MAPA Y FUNCIONES CONSERVADAS
+Búsqueda por nombre, contornos de parcelas, área y perímetro, capas, PDF/GeoJSON,
+calculadoras, inventario, etiquetas y QR continúan incluidos. El mapa y la
+búsqueda requieren Internet. Las imágenes decorativas no representan tu finca.
+
+COMPROBAR TU GUARDADO REAL
+1. Instala SQL 03 si falta. Inicia sesión en INICIAR.cmd.
+2. En Conexión y ayuda > Diagnóstico pulsa Comprobar conexión, tablas e imágenes.
+3. Crea una ficha propia y una tarea. Actualiza y comprueba que reaparecen.
+4. Guarda un diseño y vuelve a iniciar sesión para comprobar su conservación.
+Estas acciones requieren tu cuenta; no se probaron escrituras ni subidas remotas
+autenticadas desde esta entrega. No se cambió ni eliminó tu base de datos.
+
+PRUEBAS
+43 pruebas automatizadas aprobadas: reglas y permisos MVC, 20 pantallas de ejemplo,
+diez PDF, geometría, cálculos, validación del diseño y sus imágenes, estados
+vacíos, agenda sin tabla y separación DEMO/real. Se usan modelos en memoria.
+Revisión visual local: inicio DEMO con indicadores y tareas, tipografía guardada,
+agenda de ejemplo y diagnóstico con una tabla ausente simulada.
+Consulta PRUEBAS.txt para el resultado de la comprobación remota de esta edición.

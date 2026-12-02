@@ -1,0 +1,30 @@
+REPORTES EXPLICADOS
+
+1. Elige uno de los diez documentos.
+2. Lee la fuente: indica el modulo que aporta los registros.
+3. Revisa Fichas consultadas, Con asignacion, Sin asignacion y Filas del detalle.
+4. Lee la tabla: codigo, descripcion, estado guardado y fecha del vinculo.
+5. Pulsa Preparar reporte y despues Descargar PDF.
+
+Fichas consultadas cuenta registros de la fuente. Filas del detalle puede ser
+mayor si una ficha tiene varias asignaciones. Sin asignacion no significa que
+la ficha no exista; significa que todavia no tiene un vinculo registrado.
+Sin fecha significa que el vinculo no incluye fecha. No es fecha de cosecha.
+
+Ejemplo DEMO: 3 fichas, 3 asignadas y 3 filas. Si una ficha recibe otra asignacion,
+el detalle tendra 4 filas, pero siguen siendo 3 fichas.
+
+Los nombres y las tablas conservan el mapeo del documento del profesor:
+reporte 1 usa modulo 1, hasta reporte 10 usa modulo 10. Los titulos no siempre
+coinciden con el tema de su fuente; por eso se muestra el origen y alcance.
+Estas plantillas muestran identificacion, estado y asignacion, no calculan
+automaticamente agua, costos, rendimiento ni certifican cumplimiento.
+
+El PDF incorpora explicacion, resumen y detalle. La huella de los datos queda
+una sola vez en el encabezado para facilitar la lectura. El comprobante SHA-256
+verifica el archivo final. Preparar registra auditoria; consultar la vista previa
+no escribe. En DEMO, los datos y la auditoria permanecen en memoria.
+
+Esta mejora no necesita SQL nuevo. Se mantiene la misma conexion Supabase.
+Si no aplicaste SQL 03 anterior, agenda y escenarios siguen pendientes de esa
+actualizacion. Los ejemplos PDF de la carpeta externa estan marcados DEMO.
