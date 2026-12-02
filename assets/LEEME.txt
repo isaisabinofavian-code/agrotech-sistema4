@@ -1,0 +1,4 @@
+Las nueve imagenes PNG son ilustraciones agricolas generadas con IA para esta
+interfaz. No documentan parcelas, cosechas, trabajadores o sensores reales.
+Se incluyen localmente: las portadas no dependen de un servidor de fotografias.
+El mapa y las consultas de clima/localidades requieren conexion a Internet.
