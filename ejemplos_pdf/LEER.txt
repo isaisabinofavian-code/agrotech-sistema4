@@ -1,0 +1,3 @@
+Diez ejemplos ficticios en el orden académico 01 a 10.
+No son registros reales ni certificados. Cada PDF explica su módulo de origen.
+Para generar documentos con tus datos utiliza Centro de reportes > Mis registros de Supabase.
