@@ -1,0 +1,12 @@
+streamlit>=1.67,<2
+pandas>=2,<3
+numpy>=1.26,<3
+supabase>=2,<3
+reportlab>=4,<5
+folium>=0.17,<1
+streamlit-folium>=0.23,<1
+pyproj>=3.6,<4
+qrcode[pil]>=7,<9
+Pillow>=10,<13
+
+shapely>=2,<3
